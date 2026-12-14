@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block content %}
+<h1 class="page-title">{{ heading }}</h1>
+<section class="grid3">{% for a in articles %}{{ card(a) }}{% endfor %}</section>
+{% endblock %}

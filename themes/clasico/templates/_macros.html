@@ -1,0 +1,27 @@
+{% macro lead(a) %}
+<article class="lead-story{% if not a.image %} noimg{% endif %}">
+  {% if a.image %}<a class="thumb" href="{{ base }}{{ a.url }}"><img src="{{ a.image }}" alt="" loading="eager" referrerpolicy="no-referrer"></a>{% endif %}
+  <a class="cat" href="{{ base }}{{ a.category_url }}">{{ a.category }}</a>
+  <h2><a href="{{ base }}{{ a.url }}">{{ a.title }}</a></h2>
+  {% if a.summary and a.card_summary %}<p class="deck">{{ a.summary }}</p>{% endif %}
+  <time datetime="{{ a.iso }}">{{ a.date_str }} · {{ a.time_str }}</time>
+</article>
+{% endmacro %}
+
+{% macro brief(a) %}
+<li class="brief">
+  <a class="cat" href="{{ base }}{{ a.category_url }}">{{ a.category }}</a>
+  <h3><a href="{{ base }}{{ a.url }}">{{ a.title }}</a></h3>
+  <time datetime="{{ a.iso }}">{{ a.date_str }} · {{ a.time_str }}</time>
+</li>
+{% endmacro %}
+
+{% macro card(a) %}
+<article class="card{% if not a.image %} noimg{% endif %}">
+  {% if a.image %}<a class="thumb" href="{{ base }}{{ a.url }}"><img src="{{ a.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>{% endif %}
+  <a class="cat" href="{{ base }}{{ a.category_url }}">{{ a.category }}</a>
+  <h3><a href="{{ base }}{{ a.url }}">{{ a.title }}</a></h3>
+  {% if a.summary and a.card_summary %}<p>{{ a.summary }}</p>{% endif %}
+  <time datetime="{{ a.iso }}">{{ a.date_str }} · {{ a.time_str }}</time>
+</article>
+{% endmacro %}

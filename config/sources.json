@@ -1,0 +1,55 @@
+{
+  "sources": [
+    {
+      "id": "fuente-01",
+      "name": "Blogger propio (econo98de)",
+      "url": "https://econo98de.blogspot.com/feeds/posts/default",
+      "enabled": true,
+      "fetch_full": true,
+      "content_selector": ".post-body",
+      "remove_selectors": []
+    },
+    {
+      "id": "fuente-02",
+      "name": "El Cronista",
+      "url": "https://www.cronista.com/arc/outboundfeeds/news/",
+      "enabled": true,
+      "fetch_full": true,
+      "category_from_url": true,
+      "category_map": {
+        "economia-politica": "Economía y Política",
+        "finanzas-mercados": "Finanzas y Mercados",
+        "negocios": "Negocios",
+        "columnistas": "Columnistas"
+      },
+      "remove_selectors": []
+    },
+    {
+      "id": "fuente-03",
+      "name": "Ámbito - Economía",
+      "url": "https://www.ambito.com/rss/pages/economia.xml",
+      "enabled": true,
+      "fetch_full": true,
+      "content_selector": "",
+      "remove_selectors": []
+    },
+    {
+      "id": "fuente-04",
+      "name": "Ámbito - Finanzas",
+      "url": "https://www.ambito.com/rss/pages/finanzas.xml",
+      "enabled": true,
+      "fetch_full": true,
+      "content_selector": "",
+      "remove_selectors": []
+    },
+    {
+      "id": "fuente-05",
+      "name": "El Economista",
+      "url": "https://eleconomista.com.ar/economia/feed/",
+      "enabled": true,
+      "fetch_full": true,
+      "content_selector": "",
+      "remove_selectors": []
+    }
+  ]
+}

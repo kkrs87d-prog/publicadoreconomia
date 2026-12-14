@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_macros.html" import lead, brief, card %}
+{% block content %}
+{% if articles %}
+<section class="front">
+  <div class="front-main">{{ lead(articles[0]) }}</div>
+  {% if articles|length > 1 %}
+  <aside class="latest">
+    <h2 class="section-title">Últimas noticias</h2>
+    <ul>{% for a in articles[1:7] %}{{ brief(a) }}{% endfor %}</ul>
+  </aside>
+  {% endif %}
+</section>
+{% if articles|length > 7 %}
+<h2 class="section-title wide">Más noticias</h2>
+<section class="grid3">{% for a in articles[7:] %}{{ card(a) }}{% endfor %}</section>
+{% endif %}
+<p class="more"><a href="{{ base }}/archivo/">Ver el archivo completo →</a></p>
+{% else %}
+<p class="muted">Todavía no hay noticias publicadas.</p>
+{% endif %}
+{% endblock %}
