@@ -21,7 +21,7 @@
   },
   "home_count": 30,
   "nav_max": 8,
-  "exclude_categories": [],
+  "exclude_categories": ["Columnistas", "Financial Times", "Clase"],
   "ignore_categories": [],
   "strip_body_links": false,
   "remove_source_credit": false
