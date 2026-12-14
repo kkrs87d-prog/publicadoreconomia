@@ -6,7 +6,7 @@
   "language": "es",
   "timezone": "America/Argentina/Buenos_Aires",
 "domain": "",
-"base_path": "/economia-hoy",
+"base_path": "/publicadoreconomia",
   "sources": ["fuente-01", "fuente-02", "fuente-03", "fuente-04", "fuente-05"],
   "theme": "clasico",
   "colors": {
