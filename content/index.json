@@ -297,6 +297,15 @@
    "revision": 1,
    "tries": 0
   },
+  "1fac38d285ebb8da": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-14T22:48:04Z",
+   "hash": "7559dd896f1481792629b93ffe3ce5b03ce21d45",
+   "path": "articles/2026/12/1fac38d285ebb8da.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "1fb90fad1715522d": {
    "enriched": false,
    "ev": 2,
@@ -1295,6 +1304,15 @@
    "path": "articles/2026/12/64568b9a68171047.xml",
    "revision": 1,
    "tries": 0
+  },
+  "65c0996339f99cd0": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-14T22:48:03Z",
+   "hash": "07c1e2c17e3808bfbf23032f3bb3c4ae1c5aeeb2",
+   "path": "articles/2026/12/65c0996339f99cd0.xml",
+   "revision": 1,
+   "tries": 1
   },
   "65f5c0ba119dfcca": {
    "enriched": false,
@@ -2317,9 +2335,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-14T22:29:31Z",
-   "hash": "db1a563ecf77018e0e2ef9e80d6eaccd6653b6b3",
+   "hash": "0377f480dbb0f477ce4a012771c40135fe56959b",
    "path": "articles/2026/12/bcd3aa95ba1040b7.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "bd38ceedcd302a80": {
@@ -3271,6 +3289,7 @@
   "2491edd20d969d226f6815d1d015f0ace0a7b98e": "af53b469e5bccf96",
   "24fcd38103dab8caac83dc6dd3b2cda0bf422af9": "ece491ecfb65ae1b",
   "26c547ea0a091e78f103184e0e66c872564a0a3b": "7995f580a8172ab2",
+  "285a265b9d1a515695533f8d8762cfb2e8d47606": "65c0996339f99cd0",
   "29265769ab8770f3280576cda9d1034ef0dd6ff8": "64188b600e4e4715",
   "2972e6dec933e51cac9491840fed8911a761ba69": "ece235bfaf7a68d7",
   "2cb673a6daa954a566b0c7f79ee74eefc3a162dd": "eb799f6a45f660f4",
@@ -3541,6 +3560,7 @@
   "e4ba7f16e511505fdfc8c22c3817f38b496bbe30": "e388cbbd47a10b83",
   "e500749434ce63de79a78bb2b13df72bf1c89f65": "efa8f531fb82817b",
   "e5c4a2be0260451ea4c5b7eaaf442159d0881f6d": "b2c3a8d13db1562d",
+  "e7f92a5a610bd6f59df7ec4e67b240b675226df3": "1fac38d285ebb8da",
   "eac8b9e8bac69aedfbbed9f31a7e41acac1ff828": "aeae3a4c7b8b6f4a",
   "eb06a2573065291485b3beceac6c257f9342bbb8": "326c451a4791778c",
   "ebb402f9b49963412b62d78df591b5e7653c1d02": "7abacb8706cef350",
