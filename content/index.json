@@ -1363,9 +1363,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-15T17:22:59Z",
-   "hash": "2feed53817bfadf9e2bb3a5d0fd9e0827fae1b4e",
+   "hash": "0fd447f147aff6a8309cf0255be1ddfbd0588b9e",
    "path": "articles/2026/12/53134c3bb70e63be.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "533a47ddabf3f8a9": {
@@ -2295,6 +2295,15 @@
    "revision": 1,
    "tries": 0
   },
+  "89db859d0a85cff9": {
+   "enriched": false,
+   "ev": 2,
+   "first_seen": "2026-12-15T17:56:58Z",
+   "hash": "964d0fd3b6d0cb4157134b7e7bd54b54497055c9",
+   "path": "articles/2026/12/89db859d0a85cff9.xml",
+   "revision": 1,
+   "tries": 0
+  },
   "8a38867ba11677cc": {
    "enriched": false,
    "ev": 2,
@@ -2753,6 +2762,15 @@
    "path": "articles/2026/12/ae223d133e001da4.xml",
    "revision": 1,
    "tries": 0
+  },
+  "aea09821a2419e1c": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-15T17:56:58Z",
+   "hash": "1146d580179669af6b48ee5727d8254b4fe1f7b2",
+   "path": "articles/2026/12/aea09821a2419e1c.xml",
+   "revision": 1,
+   "tries": 1
   },
   "aeae3a4c7b8b6f4a": {
    "enriched": true,
@@ -4162,6 +4180,7 @@
   "4edddc7eb4be3a0640a1b21a4064e51260181593": "e9feddbc4cca3f00",
   "4f636f3c3d20b7c7c0492a163e56d86fc7bc93fd": "bbd466b845cfd67a",
   "4f67cff02db2f4cabd76d343db0f2ec212a804d2": "6a0ed827b29da928",
+  "503fbe090c3bee8dae45cd2e421b15062cee0752": "89db859d0a85cff9",
   "50c8067c8fbb200c5112c5df2ca690d6af197b99": "3e1ae75d94e5d3c8",
   "5113f24f589e234ae0fca7f664e39583943dd8e4": "c13b2b3157397d24",
   "5149bf6d99de12c4ca2723d24c39b94d111dd39a": "91306a1ddfc46ee7",
@@ -4371,6 +4390,7 @@
   "c72cd28df7db37cefa9592074617812157136dd8": "76ca9c2bccf40d23",
   "c816cc1d1bbbeeafc09df41fd89436fa8afe59d1": "2c68ec1a9fb62f4e",
   "c88bac88dce28ea673e936a967b1eeaca56f9c2a": "93107cc06c5469b0",
+  "c97810555de90b8ef2fcfb024d84c6cd5b9d834f": "aea09821a2419e1c",
   "c99618c036f74b7ab0a0731604f111b066ad2804": "2c73d5f785e3faea",
   "ca3e58b4aee2108d02d1d9eeb041010a91f89750": "2bb2f19cf381daef",
   "ca533ef12fbf4b21be1c1f193e7827f80f2d524c": "b1577a93c6f1c562",
