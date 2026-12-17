@@ -1593,6 +1593,15 @@
    "revision": 1,
    "tries": 0
   },
+  "4bf02666ad8b00e0": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-17T03:37:57Z",
+   "hash": "ac98c4d396526ce0b738a9481d3575370bfc0a2c",
+   "path": "articles/2026/12/4bf02666ad8b00e0.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "4c0d4345867ea2ce": {
    "enriched": true,
    "ev": 2,
@@ -3213,6 +3222,15 @@
    "revision": 1,
    "tries": 1
   },
+  "95d3f1a4b573567e": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-17T03:37:57Z",
+   "hash": "04bef77a367fc871d9b64996009073a72dd2b2f0",
+   "path": "articles/2026/12/95d3f1a4b573567e.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "961c53d93ce29d20": {
    "enriched": true,
    "ev": 2,
@@ -4468,9 +4486,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-17T01:32:36Z",
-   "hash": "fba3f0c0d7bbbd9c57eadd743ea8e8db369e92d4",
+   "hash": "ae8290b1427196dffd1c82425224aea489786ce0",
    "path": "articles/2026/12/d63c4ffda1113452.xml",
-   "revision": 2,
+   "revision": 3,
    "tries": 0
   },
   "d6956fb3724194e9": {
@@ -5745,6 +5763,7 @@
   "97815896a3fcf169b112708458dc83eb5292ca0f": "b5f07e8c102d9ed7",
   "97ac82538d15507ae226e5834fe115db91d4b292": "6eb3e405bad9cb5b",
   "97bbe75ce7165ef8ae4d7ab8f8df364eea6aa297": "74a9aa90b2ca8420",
+  "97cfdac7ce0504d0c2ef0ca6f961a8d4b2923b20": "95d3f1a4b573567e",
   "97f414d0cef7ac863e607e8b84c1e577fbd86ec6": "d3a8305430164d65",
   "984307e20b2e32f1b2d785b12623f915040dd07c": "117630aa82152602",
   "988bddec4300190223db37c599b587ebdd28c70f": "77bb8f1d8d079dcc",
@@ -5929,6 +5948,7 @@
   "e7f92a5a610bd6f59df7ec4e67b240b675226df3": "1fac38d285ebb8da",
   "e90e08b21275f1e0af8c68b71069122e5302cdb4": "2b2343845be5c8d2",
   "e9d7a985181c3dfc8feab725d4a48d3664a95cd9": "128d38381054e126",
+  "ea99bc3d4c8146a6fb1ef816c7e15def80077b78": "4bf02666ad8b00e0",
   "eac8b9e8bac69aedfbbed9f31a7e41acac1ff828": "aeae3a4c7b8b6f4a",
   "eae053988b3c69b40d76ff7b6a139ed8a1d02888": "93adffbf21b19bc2",
   "eb06a2573065291485b3beceac6c257f9342bbb8": "326c451a4791778c",
