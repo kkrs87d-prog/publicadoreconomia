@@ -130,10 +130,10 @@
    "enriched": true,
    "ev": 2,
    "first_seen": "2026-12-22T14:47:08Z",
-   "hash": "9af38abdc98bfa74dff5eb4d199a861de9cea5fb",
+   "hash": "e153f8491c3f8c768e3d393a55d57cafb0dc9094",
    "path": "articles/2026/12/03fca1d8df635d81.xml",
-   "revision": 1,
-   "tries": 1
+   "revision": 2,
+   "tries": 2
   },
   "04180c2f8581d115": {
    "enriched": false,
@@ -1948,9 +1948,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-22T15:45:04Z",
-   "hash": "eb665edf89f0c997cbe4ba25832df482d5ced6b1",
+   "hash": "812967696b2cb7591535b8a9d87805bcd8d40bf0",
    "path": "articles/2026/12/3ad92c20db400bb0.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "3b24b4128d4f75d6": {
@@ -3420,6 +3420,15 @@
    "revision": 1,
    "tries": 0
   },
+  "638a69d06a671922": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-22T16:45:58Z",
+   "hash": "996855e32c51b030084b30b4579adeac8ef687f4",
+   "path": "articles/2026/12/638a69d06a671922.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "63dd0c56cefa8b92": {
    "enriched": true,
    "ev": 2,
@@ -4243,10 +4252,10 @@
    "enriched": true,
    "ev": 2,
    "first_seen": "2026-12-22T12:14:09Z",
-   "hash": "3700a26cd9382ce3b0d5a06895b84bc91af05df7",
+   "hash": "454e1d91e04195f40465a89f5c0f421a18ee7497",
    "path": "articles/2026/12/7cc8e3e92006b0df.xml",
-   "revision": 1,
-   "tries": 1
+   "revision": 2,
+   "tries": 2
   },
   "7d87b61aae6c1dfa": {
    "enriched": false,
@@ -5418,6 +5427,15 @@
    "revision": 1,
    "tries": 0
   },
+  "a3c4f5b15e854bb9": {
+   "enriched": false,
+   "ev": 2,
+   "first_seen": "2026-12-22T16:45:58Z",
+   "hash": "297271340221e878ea58d5eb101d3c9a0436b766",
+   "path": "articles/2026/12/a3c4f5b15e854bb9.xml",
+   "revision": 1,
+   "tries": 0
+  },
   "a3cf498ea60423c3": {
    "enriched": true,
    "ev": 2,
@@ -6385,9 +6403,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-22T09:19:23Z",
-   "hash": "00cd28a2c5ce313c3928c574e0dc5d3487bbc25d",
+   "hash": "d8b6ddebde88b4d6d4e4217a7d63952b4360d052",
    "path": "articles/2026/12/c127e1cd3e7f691b.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "c13b2b3157397d24": {
@@ -6506,6 +6524,15 @@
    "path": "articles/2026/12/c48e716bf0cad244.xml",
    "revision": 1,
    "tries": 0
+  },
+  "c496961321040d29": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-22T16:46:00Z",
+   "hash": "d604e88063324c78cdc4bc24d62cf4ab12791540",
+   "path": "articles/2026/12/c496961321040d29.xml",
+   "revision": 1,
+   "tries": 1
   },
   "c4b54335c88525e4": {
    "enriched": false,
@@ -8888,6 +8915,7 @@
   "2be34a7502f6ff4f4c32ef2dadbbff4926884be6": "daa5ad2a17f3ab8a",
   "2c5eb6d2af3c5a65c0b5ab13a177589e041598ef": "e814eaf0c8ecd4c5",
   "2c6a84ea846d4167447c6e36fe3b737a380cb5c9": "6d285cf8254beae6",
+  "2c75625cec66bd9db43a8128d049b6e461a11155": "c496961321040d29",
   "2cb673a6daa954a566b0c7f79ee74eefc3a162dd": "eb799f6a45f660f4",
   "2d2d704276d21652defad08b7168661b950f2f4b": "fc6bc0714fb2fd62",
   "2d5b2d3b87a9d81e7aab3c8f8e9e428fb0e26294": "ed8149b01926e819",
@@ -8989,6 +9017,7 @@
   "4547b52e1720ef84ec2d018dfc154ca20a498c08": "633bc0bdb72d96c7",
   "45c3106884ace5bcd16d44b51c055e1925be6cde": "22aced60a6e76bab",
   "45c3526c90d0d6af5192814e9fe3645b2b261a17": "2135d68afe3a65a0",
+  "45c9c3d8d117edf493555544b7f8c65187bc0399": "a3c4f5b15e854bb9",
   "45f275d1cc0a8090a2c43bbd77370d1ae86887c1": "35a20c05205ee63b",
   "4638db89ee2ffbe229a9dd97b3ef09bb082bd6aa": "f2c6bb6a3d1bd8cc",
   "46da722dacda24bea501f181056745bff56a2a9b": "dc8e171bcd7b38b5",
@@ -9569,6 +9598,7 @@
   "de7117eb337102006ca75f181ff58e8a532c1f15": "d04376f699858a2c",
   "deacb525e29b345a6b1bad674ef0ab679c639086": "2b6f9c90fe6f3440",
   "dec41c6877c9a245adb2faacb7057b5f21d3668c": "fd8f39e007e217c9",
+  "df67efe9c4798e94510de00688b12a63fc82db23": "638a69d06a671922",
   "df717a56b57830e500749349fabfe58371a796e4": "4c85fb238b537d8b",
   "df725a4f494e00b090326d7cd98a6abc4900724d": "5ad16e1c2a862d8e",
   "df7fceb39df0f6ca713dee1362ddf3a625c9bf07": "3e3808fa4b828415",
