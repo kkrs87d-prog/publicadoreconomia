@@ -5949,6 +5949,15 @@
    "revision": 1,
    "tries": 1
   },
+  "ba15692d27da552b": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-22T03:47:21Z",
+   "hash": "b7314e7cc10be03a6e40167e82d42e960c41ee82",
+   "path": "articles/2026/12/ba15692d27da552b.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "ba5bcf9831b5156b": {
    "enriched": true,
    "ev": 2,
@@ -6299,6 +6308,15 @@
    "path": "articles/2026/12/c52926190094a42e.xml",
    "revision": 1,
    "tries": 0
+  },
+  "c54e9a91964f295d": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-22T03:47:22Z",
+   "hash": "f168d6876dae664d8e210e67d8061a9768d077ea",
+   "path": "articles/2026/12/c54e9a91964f295d.xml",
+   "revision": 1,
+   "tries": 1
   },
   "c598fbfef3b03bb7": {
    "enriched": false,
@@ -7357,9 +7375,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-22T02:51:51Z",
-   "hash": "b2aa5772c6f3c3e8dc620c738dc98091c6eb1b57",
+   "hash": "de150d10b9e1a67711a9ddffbc0a79509df29c72",
    "path": "articles/2026/12/e481ec998b24b913.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "e48fde73e81130b4": {
@@ -8481,6 +8499,7 @@
   "2b0a061465b85d08a4473adc23825675e9724903": "32400c79be8e999c",
   "2b2c7bd62d48aa0782950cc07265d6a0bd3a1ba7": "4bf7fd76b9ee8891",
   "2b3287325dd5eed391bd363814ff8ddd4ac0dc5f": "37e41affc3102644",
+  "2b5655e8eca893e56858c234a7a9a15415164d0c": "ba15692d27da552b",
   "2be34a7502f6ff4f4c32ef2dadbbff4926884be6": "daa5ad2a17f3ab8a",
   "2c5eb6d2af3c5a65c0b5ab13a177589e041598ef": "e814eaf0c8ecd4c5",
   "2c6a84ea846d4167447c6e36fe3b737a380cb5c9": "6d285cf8254beae6",
@@ -8962,6 +8981,7 @@
   "aad1a93c1b05a21443f67ed83fdcaa1276dedc79": "5cb259b07cb6fef4",
   "ab551e59737b9b9f17de76b0cea0dcdebda8054a": "a8211134a8ca819e",
   "abc34a0f1fa6cbe3f01ab22f41a7bf74499c164e": "05caa70d84ed38c4",
+  "abdfd25efaf54fbf0b5877f932e787493e2e3aff": "c54e9a91964f295d",
   "ac0dfc4de908739fa8afff001073d9475f628cf5": "80e3bb8d5497d72d",
   "acfd3f54ffb1936bb84ac413aaae660b18706356": "4ac22351f0ef3589",
   "ad2456b98675917bcf4a64a120080ef58005ec12": "ca9b7370e5bd3071",
