@@ -1327,9 +1327,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-27T17:04:47Z",
-   "hash": "49806b5b44437672b29eae4ad81aa99f497b15a3",
+   "hash": "8c75a62d48d742e7eca280922c78872eeccf13ff",
    "path": "articles/2026/12/229b2e15a32aba2f.xml",
-   "revision": 2,
+   "revision": 3,
    "tries": 0
   },
   "22aced60a6e76bab": {
@@ -7915,9 +7915,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-27T16:02:29Z",
-   "hash": "3ae585fc87a88eaf3ad74bc0fb98d12e6268e517",
+   "hash": "24e319caab9336dd0ff9aad9368db44c29d4abd4",
    "path": "articles/2026/12/bc4eb815465d4202.xml",
-   "revision": 3,
+   "revision": 4,
    "tries": 0
   },
   "bc56495a08309504": {
