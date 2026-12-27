@@ -1327,9 +1327,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-27T17:04:47Z",
-   "hash": "d2fbb7c551f6c6cfa0b23298a10aea9c5d483da9",
+   "hash": "49806b5b44437672b29eae4ad81aa99f497b15a3",
    "path": "articles/2026/12/229b2e15a32aba2f.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "22aced60a6e76bab": {
@@ -8190,6 +8190,15 @@
    "revision": 1,
    "tries": 1
   },
+  "c348b1d1e4effdea": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-27T19:34:54Z",
+   "hash": "01a9707b1d3497c410a49caa797e0163025950b8",
+   "path": "articles/2026/12/c348b1d1e4effdea.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "c36fd29c999284b8": {
    "enriched": false,
    "ev": 2,
@@ -10134,6 +10143,15 @@
    "revision": 2,
    "tries": 0
   },
+  "eb6a7f641f724b74": {
+   "enriched": true,
+   "ev": 2,
+   "first_seen": "2026-12-27T19:34:53Z",
+   "hash": "a055666517f6975acb52c4975e02a0306193b7bc",
+   "path": "articles/2026/12/eb6a7f641f724b74.xml",
+   "revision": 1,
+   "tries": 1
+  },
   "eb799f6a45f660f4": {
    "enriched": true,
    "ev": 2,
@@ -11514,6 +11532,7 @@
   "5705be932866a8889323d7843c3d0d9d954fae5b": "b1e9b5546cccbd6f",
   "57176415d6d1efd31d9bbf26809c99295d7c476d": "6e47537a57c5e116",
   "5718e42c0599249ce7c0cccce528f0839202ce44": "e8dbb8221f817131",
+  "571ac222a129f27b6c2f470c1cf18b73e9ec1c0b": "c348b1d1e4effdea",
   "578c30ae2c7e0b67dffa10969abe187b494cdf56": "ecb25731b5b03221",
   "57b25bfb34f487e8e22b5bc297cb2004d48e45dc": "49652daccd64e8b3",
   "57b2f8a1225f003e8cbc4a35870e1ef0cae23a87": "4eba87fc01a2e2e9",
@@ -11797,6 +11816,7 @@
   "8fb6195bb6b1d956fa9775c400bb72784fa5133a": "ef461008de8480fb",
   "8fee1c3853de2d737fc33d155e7a8a8438af638c": "9a67ff38d8c7e1f9",
   "90266de8794edf3c51c213befbeddc71cad2e21f": "ab5bd83efa5ec7d6",
+  "905829286665b493f649a3d477d36e34ee1f3df1": "eb6a7f641f724b74",
   "909295ffd7bdea05e74d716dd6737e794ab40532": "8c9a30f3fe80df25",
   "90965ebc804ed81ce934c9c9d1d03a8ce50bb37e": "ca9472b1d0496e85",
   "90f518a2119334ef4b4bedfd790b5ff4255fefef": "c0e1c2de9d466455",
