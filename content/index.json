@@ -220,9 +220,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-28T19:45:30Z",
-   "hash": "58634892091f76b22e79319e44ec65351fe40a4d",
+   "hash": "bead5905145fe6b2d756f8f3ebbe56af0dc79d7a",
    "path": "articles/2026/12/0513dc8011250a2e.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "051e27ae3ef90f68": {
@@ -1408,9 +1408,9 @@
    "enriched": false,
    "ev": 2,
    "first_seen": "2026-12-28T20:37:38Z",
-   "hash": "0dd0f2fb5878f67714ca5217fde14b44013c320f",
+   "hash": "d81badd9aea7dcf8dd3fe9778db59ebdc9e1a52c",
    "path": "articles/2026/12/2151bee808d74b65.xml",
-   "revision": 1,
+   "revision": 2,
    "tries": 0
   },
   "2199606a4f25499e": {
